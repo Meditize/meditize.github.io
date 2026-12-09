@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://meditize.app/sitemap-index.xml
+Sitemap: https://meditize.github.io/sitemap.xml
