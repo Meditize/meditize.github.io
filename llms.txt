@@ -1,0 +1,41 @@
+# Meditize
+
+> Meditize offers a browser extension for reading, guided eye exercises and screen breaks. Meditize Lab also develops accessibility tools for websites and workplace software.
+
+Meditize Lab was founded in Finland in 2023 by engineers in human–computer interaction.
+
+**Browser extension**
+
+Meditize is free to install and use in Chrome, Firefox and Edge. Features include guided 30-second eye exercises, scheduled reminders, a 20-20-20 break timer, ambient audio and exercise progress tracking. Reading Mode offers adjustable text size and themes. Dark Mode and Blue Light Blocker adjust page appearance.
+
+**Pricing**
+
+Meditize Pro unlocks additional exercises and audio tracks. The lifetime license costs USD 9 as a one-time purchase with no recurring subscription. Check Gumroad for current pricing and applicable taxes.
+
+**Accessibility tools for organizations**
+
+The Website Accessibility Widget is in development. It lets visitors adjust text size and contrast or follow a reading guide. Workplace Accessibility is available as a pilot to test focus controls in specific workflows within internal applications.
+
+These tools do not guarantee WCAG or ADA compliance. Eye exercises are not a substitute for professional medical care.
+
+## Official website
+
+- [Meditize](https://meditize.github.io/): Product overview, interactive demos and FAQs.
+- [Support](https://meditize.github.io/support/): Installation, troubleshooting and contact information.
+- [Privacy Policy](https://meditize.github.io/privacy/): Data handling and privacy requests.
+
+## Browser extensions
+
+- [Google Chrome](https://chromewebstore.google.com/detail/eye-exercises-vision-care/jnmmnipcjejnofidackkaghkddddhaml): Chrome Web Store listing.
+- [Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/meditize/): Firefox Add-ons listing.
+- [Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/eye-exercises-vision-ca/mccdcepoinaajejjcleamiomkjofhphk): Microsoft Edge Add-ons listing.
+
+## Purchase and partnerships
+
+- [Meditize Pro](https://meditizeapp.gumroad.com/l/wrulk): Purchase a lifetime license on Gumroad.
+- [Affiliate Program](https://meditizeapp.gumroad.com/affiliates): Apply to earn commission on referred Pro sales.
+- [All Links](https://linktr.ee/meditize): Official Meditize links.
+
+## Optional
+
+- [Eye Exercises by Meditize](https://www.youtube.com/@EyeWorkouts/): Guided eye exercise videos.
