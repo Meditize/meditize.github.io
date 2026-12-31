@@ -38,9 +38,13 @@ Gumroad handles purchases and receives your licence key when you verify a licenc
       uninstall the extension, Chrome opens an optional feedback form hosted on Google Forms.
 </p> </section> <section id="chatgpt" aria-labelledby="chatgpt-data">
   <h2 id="chatgpt-data">Meditize for ChatGPT</h2>
-  <p>When you ask for an exercise, ChatGPT can send Meditize the identifier of the exercise you choose. To show the full list, it can send a request without an identifier. Meditize processes the request in memory and returns the exercise player.</p>
-  <p>The timer and animations run on your device. Meditize does not save conversations, health information or exercise history. The ChatGPT player uses no analytics, advertising or payment services. There is no separate Meditize account or saved session to delete.</p>
-  <p>Cloudflare handles network traffic to serve the player and may process technical details such as IP addresses. OpenAI handles your conversation under its own <a class="policy-link" href="https://openai.com/policies/privacy-policy/">privacy policy</a>. You can manage your chats in ChatGPT.</p>
+  <h3>What Meditize receives and why</h3>
+  <p>ChatGPT requests the exercise list or sends an exercise identifier to open a specific activity. Our server uses that input only to return the player. No separate Meditize account is required.</p>
+  <h3>How long we keep data</h3>
+  <p>Our server processes each request in memory and keeps no copy of the input after it sends the response. The timer, animation and playback controls run on your device. The player keeps its current state in memory until the player is unloaded. Meditize keeps no conversation, health record or exercise history.</p>
+  <h3>Other uses and service providers</h3>
+  <p>Meditize does not sell player data or use it for advertising, analytics, profiling, model training or payments. The player does not send exercise progress to our server. If you email support, the information you send is separate from the player and is used to answer your request.</p>
+  <p>Cloudflare processes network details such as IP addresses to deliver and secure requests. OpenAI handles your chats and may keep the conversation after you close the player. Their retention practices are described in the <a class="policy-link" href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a> and the <a class="policy-link" href="https://openai.com/policies/privacy-policy/">OpenAI privacy policy</a>. You can manage your chats in ChatGPT.</p>
 </section>
 <section aria-labelledby="website-data"> <h2 id="website-data">Website and support</h2> <p>
 GitHub Pages hosts this website and logs visitors’ IP addresses for security. If you email us, we
