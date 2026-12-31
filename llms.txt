@@ -8,6 +8,10 @@ Meditize Lab was founded in Finland in 2023 by engineers in human–computer int
 
 Meditize is free to install and use in Chrome, Firefox and Edge. Features include guided 30-second eye exercises, scheduled reminders, a 20-20-20 break timer, ambient audio and exercise progress tracking. Reading Mode offers adjustable text size and themes. Dark Mode and Blue Light Blocker adjust page appearance.
 
+**Meditize for ChatGPT**
+
+The private preview includes eight free, silent activities. Exercises start on demand and do not require a separate Meditize account or the browser extension.
+
 **Pricing**
 
 Meditize Pro unlocks additional exercises and audio tracks. The lifetime license costs USD 9 as a one-time purchase with no recurring subscription. Check Gumroad for current pricing and applicable taxes.
@@ -23,6 +27,7 @@ These tools do not guarantee WCAG or ADA compliance. Eye exercises are not a sub
 - [Meditize](https://meditize.github.io/): Product overview, interactive demos and FAQs.
 - [Support](https://meditize.github.io/support/): Installation, troubleshooting and contact information.
 - [Privacy Policy](https://meditize.github.io/privacy/): Data handling and privacy requests.
+- [Terms of Use](https://meditize.github.io/terms/): Website, browser extension and ChatGPT terms.
 
 ## Browser extensions
 
