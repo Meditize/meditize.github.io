@@ -44,41 +44,38 @@ html {scroll-padding:var(--header-offset,76px) 18px 18px}
 .nav-install {display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;min-height:46px;padding:8px 15px;border-radius:8px;background:var(--green);color:white;font-size:1.1rem;font-weight:720}
 .nav-install img {background:white;border-radius:50%}
 .nav-install:hover,.nav-install:focus-visible,.site-bar nav > a:focus-visible,.product-menu summary:focus-visible,.index-card:focus-visible {background:var(--yellow);color:var(--ink)}
+.site-bar {gap:clamp(8px,1vw,16px);white-space:nowrap}
+.site-bar nav > a,.product-menu summary {padding-inline:8px;font-size:1.1rem}
+.product-menu-links {white-space:normal;overflow-wrap:anywhere}
+.menu-toggle,.language-list button {border:0;background:transparent;color:inherit;cursor:pointer;font:inherit;border-radius:8px}
+.menu-toggle {display:none;width:44px;height:44px;align-items:center;justify-content:center}
+.language {position:relative}
+.language summary {display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 10px;font-size:1.05rem;font-weight:730;cursor:pointer;list-style:none;border-radius:8px}
+.language summary::-webkit-details-marker {display:none}
+.language-list,.site-bar nav.mobile-open {background:white;box-shadow:0 3px 8px #15241d30;border-radius:12px;padding:8px;max-height:calc(100dvh - var(--header-offset,76px) - 12px);overflow:auto}
+.language-list {position:absolute;top:100%;right:0;width:210px;display:grid;gap:2px;font-size:1.05rem}
+.language-list button {text-align:left;padding:9px 12px;min-height:44px}
+.language-list button[aria-pressed=true],.language[open] summary,.menu-toggle[aria-expanded=true] {background:var(--soft);color:var(--green-dark);font-weight:730}
 @media(max-width:1150px){
-  .site-bar {gap:8px}
-  .site-bar nav {gap:3px}
-  .site-bar nav > a,.product-menu summary {padding-inline:6px;font-size:1.05rem}
+  .site-bar {padding-block:8px;gap:6px}
+  .brand {margin-right:auto}
+  .menu-toggle {display:flex;order:3}
+  .site-bar nav {display:none;position:absolute;top:100%;right:var(--gutter);width:min(390px,calc(100% - 2*var(--gutter)));white-space:normal}
+  .site-bar nav.mobile-open {display:grid;align-items:stretch;gap:2px;grid-template-columns:minmax(0,1fr)}
+  .product-menu-links {position:static;width:auto;box-shadow:none;padding:4px;max-height:none;overflow:visible}
+  .product-menu summary {justify-content:space-between;padding-right:14px}
+  .nav-install {display:none}
 }
-@media(max-width:960px){
-  .site-bar {display:grid;grid-template-columns:1fr auto;gap:4px;padding-block:7px}
-  .site-bar nav {grid-row:2;grid-column:1/-1;margin:0;justify-content:space-between}
-  .nav-install {grid-row:1;grid-column:2}
-  .brand {justify-self:start}
-}
-@media(max-width:650px){
-  .site-bar nav > a,.product-menu summary {min-height:44px;padding-inline:3px;font-size:.98rem;white-space:nowrap}
-  .product-menu-links .index-card {padding:8px;min-height:56px}
-  .product-menu-links .index-card strong {font-size:1.06rem}
-  .index-card .product-icon {width:40px;height:40px}
-  .index-card .product-icon :is(img,svg) {width:29px;height:29px}
-  .index-card small {margin-top:1px}
-  .nav-install {min-height:42px;padding:6px 10px;font-size:1rem}
-}
-@media(max-width:485px){
-  .site-bar nav > .nav-try {display:none}
-}
-@media(max-width:365px){
-  .site-bar nav > a,.product-menu summary {font-size:.875rem;padding-inline:2px}
-  .nav-install {gap:4px;padding:5px;font-size:.9rem}
+@media(max-width:590px){
+  .site-bar {gap:2px}
+  .language {position:static}
+  .language-list {right:var(--gutter)}
+  .language summary {padding:0 6px}
   .brand {font-size:1.2rem;gap:4px}
   .brand img {width:32px}
 }
-@media(max-width:340px){
-  .site-bar nav {gap:0}
-  .site-bar nav > a,.product-menu summary {padding-inline:1px;font-size:.84rem}
+@media(max-width:359px){
+  .brand {font-size:1.05rem}
+  .brand img {width:26px}
 }
-.mobile-try {display:none}
-@media(max-width:485px){
-  .mobile-try {display:block;padding:10px;border-radius:8px;font-size:1rem;font-weight:730}
-  .mobile-try:is(:hover,:focus-visible) {background:var(--yellow)}
-}
+.language summary:hover,.language-list button:hover,.language-list button:focus-visible {background:var(--yellow);color:var(--ink)}

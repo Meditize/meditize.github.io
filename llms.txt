@@ -4,19 +4,43 @@
 
 Meditize Lab was founded in Finland in 2023 by engineers in human–computer interaction.
 
-**Browser extension**
+## What is Meditize?
 
 Meditize is free to install and use in Chrome, Firefox and Edge. Features include guided 30-second eye exercises, scheduled reminders, a 20-20-20 break timer, ambient audio and exercise progress tracking. Reading Mode offers adjustable text size and themes. Dark Mode and Blue Light Blocker adjust page appearance.
 
-**Meditize for ChatGPT**
+## How do I get started?
+
+- [Install Meditize](https://meditize.github.io/#install) from the store for your browser. Open the extensions menu and pin Meditize for quick access.
+- [Try the figure eight](https://meditize.github.io/#eye-care-os) without installing anything. Start the exercise and follow the green dot with your eyes for 30 seconds.
+- [Preview Reading Mode](https://meditize.github.io/#reading-mode) to try larger text and light, sepia or dark backgrounds. Reading Mode simplifies an article. Dark Mode and Blue Light Blocker keep the original layout.
+- [Troubleshooting](https://meditize.github.io/support/#troubleshooting) covers missing toolbar icons, notifications and startup issues.
+
+## How do reminders work?
+
+Choose a daily reminder or set an interval during work hours. Allow notifications in both the browser and operating system. The 20-20-20 timer reminds you every 20 minutes to look at something about 20 feet (6 metres) away for 20 seconds.
+
+## Which languages are available?
+
+The landing page and extension support English, Russian, Finnish, German, French, Spanish, Brazilian Portuguese, Italian, Japanese, Turkish and Korean. Use the flag and language code in the homepage header. The website remembers the selection in this browser. The support, privacy and terms pages are in English.
+
+## Where can I watch eye workouts without the extension?
+
+- [Eye Exercises by Meditize](https://www.youtube.com/@EyeWorkouts) offers guided workouts and short tracking challenges.
+- [Zigzag tracking](https://www.youtube.com/watch?v=oSvLzobAn1o) is a three-minute exercise with target switching.
+- [Crossing paths](https://www.youtube.com/shorts/ktyUpVBnRkU) is a YouTube Short about following a green dot.
+- [Watch on the homepage](https://meditize.github.io/#eye-workouts) without installing the browser extension.
+
+## Meditize for ChatGPT
 
 The private preview includes eight free, silent activities. Exercises start on demand and do not require a separate Meditize account or the browser extension.
 
-**Pricing**
+Scheduled reminders and reading controls belong to the browser extension. See [ChatGPT support](https://meditize.github.io/support/#chatgpt) for access and playback help.
+
+## What does Meditize Pro cost?
 
 Meditize Pro unlocks additional exercises and audio tracks. The lifetime license costs USD 9 as a one-time purchase with no recurring subscription. Check Gumroad for current pricing and applicable taxes.
 
-**Accessibility tools for organizations**
+## What can teams try?
 
 The Website Accessibility Widget is in development. It lets visitors adjust text size and contrast or follow a reading guide. Workplace Accessibility is available as a pilot to test focus controls in specific workflows within internal applications.
 
@@ -41,6 +65,12 @@ These tools do not guarantee WCAG or ADA compliance. Eye exercises are not a sub
 - [Affiliate Program](https://meditizeapp.gumroad.com/affiliates): Apply to earn commission on referred Pro sales.
 - [All Links](https://linktr.ee/meditize): Official Meditize links.
 
-## Optional
+## Support and business enquiries
 
-- [Eye Exercises by Meditize](https://www.youtube.com/@EyeWorkouts/): Guided eye exercise videos.
+- [Frequently asked questions](https://meditize.github.io/#faq) covers the extension, ChatGPT, YouTube and workplace tools.
+- [Contact Meditize](https://meditize.github.io/#contact) at meditize.app@gmail.com about managed browser deployment, accessibility pilots or custom reading controls. Include your team size, software and the task you want to improve.
+- [Meditize on X](https://x.com/MeditizeApp) is the official account.
+
+## Where is extension data stored?
+
+The extension keeps settings and exercise progress in the browser. Reading Mode processes the current page locally. Amplitude receives extension usage events and a randomly generated installation ID. Gumroad processes purchases and licence verification. See the [Privacy Policy](https://meditize.github.io/privacy/) for details.

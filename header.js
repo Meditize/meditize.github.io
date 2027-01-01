@@ -43,3 +43,37 @@ document.addEventListener('keydown', event => {
     productSummary.focus();
   }
 });
+
+const menuToggle = siteHeader.querySelector('.menu-toggle');
+const siteNav = siteHeader.querySelector('nav');
+const languageMenu = siteHeader.querySelector('.language');
+function setMobileMenu(open) {
+  menuToggle.setAttribute('aria-expanded', String(open));
+  siteNav.classList.toggle('mobile-open', open);
+  if (!open) productMenu.open = false;
+  if (open && languageMenu) languageMenu.open = false;
+}
+menuToggle.addEventListener('click', () => setMobileMenu(!siteNav.classList.contains('mobile-open')));
+matchMedia('(max-width:1150px)').addEventListener('change', () => setMobileMenu(false));
+languageMenu?.addEventListener('toggle', () => {
+  if (languageMenu.open) setMobileMenu(false);
+});
+function closeOutsideMenus(event) {
+  if (!siteNav.contains(event.target) && !menuToggle.contains(event.target)) setMobileMenu(false);
+  if (languageMenu && !languageMenu.contains(event.target)) languageMenu.open = false;
+}
+document.addEventListener('click', closeOutsideMenus);
+document.addEventListener('focusin', closeOutsideMenus);
+siteNav.addEventListener('click', event => {
+  if (event.target.closest('a')) setMobileMenu(false);
+});
+document.addEventListener('keydown', event => {
+  if (event.key !== 'Escape') return;
+  if (languageMenu?.open) {
+    languageMenu.open = false;
+    languageMenu.querySelector('summary').focus();
+  } else if (siteNav.classList.contains('mobile-open')) {
+    setMobileMenu(false);
+    menuToggle.focus();
+  }
+});
